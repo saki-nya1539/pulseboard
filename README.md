@@ -1,5 +1,7 @@
 # PulseBoard（パルスボード）
 
+![CI](https://github.com/saki-nya1539/pulseboard/actions/workflows/ci.yml/badge.svg)
+
 **複数アプリケーション横断のマーケティング指標を可視化し、AIが解説・相談に答えるダッシュボードアプリ**
 
 > 短期開発イベントに向けた練習用リポジトリ
@@ -106,7 +108,7 @@
 | 認証 | Cookie + Next.js Middleware | `middleware.ts` で未ログイン時のアクセスを `/login` にリダイレクト。デモ用の簡易実装 |
 | インフラ | Vercel | Next.jsとの親和性が高く、デプロイが容易 |
 | バージョン管理 | Git / GitHub | チームでのコードレビュー・共同開発のため |
-
+| CI/CD | GitHub Actions | pushのたびに`npm run build`を自動実行し、ビルドが通ることを継続的に検証 |
 ---
 
 ## システム構成図
